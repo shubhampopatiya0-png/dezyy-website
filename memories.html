@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Memories 📸</title>
+
+    <style>
+
+        body{
+            margin:0;
+            padding:40px;
+            font-family:Arial;
+            background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+            text-align:center;
+        }
+
+        h1{
+            color:#e91e63;
+            margin-bottom:30px;
+        }
+
+        .gallery{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+            margin-top:40px;
+        }
+
+        .photo{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    transition:0.3s;
+}
+
+        .photo:hover{
+            transform:scale(1.05);
+			cursor:pointer;
+        }
+
+
+        .btn{
+            display:inline-block;
+            margin-top:40px;
+            padding:15px 30px;
+            background:#e91e63;
+            color:white;
+            text-decoration:none;
+            border-radius:40px;
+            font-size:20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>📸 Our Beautiful Memories 📸</h1>
+
+    <p>These moments are priceless ❤️</p>
+
+    <div class="gallery">
+
+    <img src="photo1.jpg" class="photo">
+
+    <img src="photo2.jpg" class="photo">
+
+    <img src="photo3.jpg" class="photo">
+
+    <img src="photo4.jpg" class="photo">
+
+</div>
+
+    <a href="index.html" class="btn">
+        ⬅ Back To Home
+    </a>
+
+</body>
+</html>
